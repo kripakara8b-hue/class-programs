@@ -5,7 +5,7 @@ int main()
     int x=10,y=20;
     printf("Before:%d %d\n"x,y);
     swap(&x,&y);
-    printf("After:%d %d\n"x,y);
+    printf("After:%d %d"x,y);
     return 0;
 }
 void swap(int *a,int *b)
