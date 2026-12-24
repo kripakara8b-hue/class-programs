@@ -6,7 +6,7 @@ void main()
     printf("Enter a and b\n");
     scanf("%d%d",&a,&b);
     x=sub(a,b);
-    printf("Substraction=%d",x);
+    printf("Substraction=%d\n",x);
 }
 int sub(int a,int b)
 {
