@@ -8,7 +8,7 @@ int main()
 void naturalnumbers()
 {
     int a[20],n,i;
-    printf("Enter the number of elements\n");
+    printf("Enter the number of elements");
     scanf("%d",&n);
     printf("The first %d natural numbers are:\n",n);
     for(i=0;i<n;i++)
