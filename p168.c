@@ -9,7 +9,7 @@ int main()
 int selectionsort(int numbers)
 {
     int a[50],n,i,j,temp;
-    printf("Enter the number of elements in the list:\n");
+    printf("Enter the number of elements in the list:");
     scanf("%d",&n);
     printf("Enter %d elements\n",n);
     for(i=0;i<n;i++)
