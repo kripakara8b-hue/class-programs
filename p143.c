@@ -15,6 +15,6 @@ void pattern()
                 {
                     printf("%d\t",a[i][j]);
                 }
-            printf("");
+            printf("\n");
         }
 }
