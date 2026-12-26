@@ -12,7 +12,7 @@ int compare(int character)
 {
     char str1[50],str2[50];
     int k;
-    printf("Enter string 1:\n");
+    printf("Enter string 1:");
     scanf("%s",str1);
     printf("Enter string 2:\n");
     scanf("%s",str2);
