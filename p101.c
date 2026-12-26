@@ -2,7 +2,7 @@
 
 int main() {
     char ch;
-    printf("Enter an alphabet character: \n");
+    printf("Enter an alphabet character: ");
     scanf(" %c", &ch);
     switch (ch) 
     {
