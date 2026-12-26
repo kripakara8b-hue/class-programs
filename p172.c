@@ -9,7 +9,7 @@ int main()
 int natural(int num)
 {
     int a[50],n,i;
-    printf("Enter the number of elements:");
+    printf("Enter the number of elements:\n");
     scanf("%d",&n);
     printf("The first %d natural numbers are:\n",n);
     for(i=0;i<n;i++)
