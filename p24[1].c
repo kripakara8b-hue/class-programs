@@ -6,7 +6,7 @@ void main()
  scanf("%d",&n_10);
  printf("Enter the number of twenmty rupees:\n");
  scanf("%d",&n_20);
- printf("Enter the number of fifty rupees:");
+ printf("Enter the number of fifty rupees:\n");
  scanf("%d",&n_50);
  printf("Enter the number of hundred rupees:");
  scanf("%d",&n_100);
