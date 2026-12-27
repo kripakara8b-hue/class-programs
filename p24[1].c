@@ -2,7 +2,7 @@
 void main()
 {
  int n_10,n_20,n_50,n_100,total_amt;
- printf("Enter the number of ten rupees:");
+ printf("Enter the number of ten rupees:\n");
  scanf("%d",&n_10);
  printf("Enter the number of twenmty rupees:");
  scanf("%d",&n_20);
