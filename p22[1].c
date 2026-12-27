@@ -2,7 +2,7 @@
 void main()
 {
  int m,km;
- printf("Enter distance in kilometer");
+ printf("Enter distance in kilometer\n");
  scanf("%d",&km);
  m=km*1000;
  printf("The distance in meter is:%d",m);
