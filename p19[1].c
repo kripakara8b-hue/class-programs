@@ -7,7 +7,7 @@ void main()
  c=a+b;
  printf("the addition of and and b is:%d\n",c);
  d=a-b;
- printf("The substraction of a and b is:%d",d);
+ printf("The substraction of a and b is:%d\n",d);
  e=a*b;
  printf("The multiplication of a and b is:%d",e);
  f=a/b;
