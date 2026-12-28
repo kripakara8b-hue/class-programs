@@ -3,7 +3,7 @@ int main()
 {
  int n, i, j, k, sum=0;
         float avg=0.0;
-        printf("\n Enter the value of n:");
+        printf("\n Enter the value of n:\n");
         scanf("%d",&n);
         for(i=1;i<=n;i++)
                 {
