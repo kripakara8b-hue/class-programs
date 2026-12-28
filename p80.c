@@ -10,7 +10,7 @@ int main()
                         sum=sum+i;
                         avg=(float)sum/n;
                         printf("\n The sum of first n natural numbetrs=%d",sum);
-                        printf("\n The avarage of first n natural numbers=%.2f",avg);
+                        printf("\n The avarage of first n natural numbers=%.2f\n",avg);
                 }
         return 0;
 }
