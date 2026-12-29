@@ -3,7 +3,7 @@ void swap(int a,int b);
 int main()
 {
     int x=10,y=20;
-    printf("Before:%d %d\n",x,y);
+    printf("Before:%d %d",x,y);
     swap(x,y);
         printf("After:%d %d\n",x,y);
     return 0;
