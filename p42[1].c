@@ -8,6 +8,6 @@ void main()
  { 
   fact=fact*i;
  }
- printf("Factorial is=%d",fact);
+ printf("Factorial is=%d\n",fact);
 }
  
