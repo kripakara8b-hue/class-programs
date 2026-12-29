@@ -6,7 +6,7 @@ void main()
     printf("Enter the a and b\n");
     scanf("%d%d",&a,&b);
     x=sum(a,b);
-    printf("Sum is=%d\n",x);
+    printf("Sum is=%d",x);
 }
 int sum(int a,int b)
   {
