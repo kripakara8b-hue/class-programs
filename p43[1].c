@@ -2,7 +2,7 @@
 void main()
 {
  int n,i,j,num=1;
- printf("Enter the number of rows:");
+ printf("Enter the number of rows:\n");
  scanf("%d",&n);
  for(i=1;i<=n;i++)
  {
