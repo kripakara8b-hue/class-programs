@@ -12,7 +12,7 @@ int main()
   case 1:printf("Enter the radius:\n");
          scanf("%f",&radius);
          x=3.142*radius*radius;
-         printf("Area of the circle is=%f",x);
+         printf("Area of the circle is=%f\n",x);
          break;
   case 2:printf("Enter breadth");
          scanf("%f",&breadth);
