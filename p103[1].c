@@ -21,7 +21,7 @@ int main()
          x=breadth*length;
          printf("The area of the rectangle is=%f\n",x)
          break;
-  case 3:printf("Enter the base");
+  case 3:printf("Enter the base\n");
          scanf("%f",&base);
          printf("Enter the side");
          scanf("%f",&side);
