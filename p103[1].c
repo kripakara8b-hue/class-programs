@@ -9,7 +9,7 @@ int main()
  scanf("%d",&ch);
  switch(ch)
  {
-  case 1:printf("Enter the radius:");
+  case 1:printf("Enter the radius:\n");
          scanf("%f",&radius);
          x=3.142*radius*radius;
          printf("Area of the circle is=%f",x);
