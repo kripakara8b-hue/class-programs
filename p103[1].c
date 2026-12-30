@@ -26,7 +26,7 @@ int main()
          printf("Enter the side\n");
          scanf("%f",&side);
          x=0.5*base*side;
-         printf("Area of the triangle is=%f",x);
+         printf("Area of the triangle is=%f\n",x);
          break;
   default:
           printf("Wrong choice");
