@@ -23,7 +23,7 @@ int main()
          break;
   case 3:printf("Enter the base\n");
          scanf("%f",&base);
-         printf("Enter the side");
+         printf("Enter the side\n");
          scanf("%f",&side);
          x=0.5*base*side;
          printf("Area of the triangle is=%f",x);
