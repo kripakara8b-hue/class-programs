@@ -19,7 +19,7 @@ int main()
          printf("Enter the lenght\n");
          scanf("%f",&length);
          x=breadth*length;
-         printf("The area of the rectangle is=%f",x)
+         printf("The area of the rectangle is=%f\n",x)
          break;
   case 3:printf("Enter the base");
          scanf("%f",&base);
