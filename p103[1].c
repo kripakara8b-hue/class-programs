@@ -14,7 +14,7 @@ int main()
          x=3.142*radius*radius;
          printf("Area of the circle is=%f\n",x);
          break;
-  case 2:printf("Enter breadth");
+  case 2:printf("Enter breadth\n");
          scanf("%f",&breadth);
          printf("Enter the lenght");
          scanf("%f",&length);
